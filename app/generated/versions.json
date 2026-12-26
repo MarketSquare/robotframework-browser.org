@@ -1,6 +1,7 @@
 {
-  "browser": "21.1.0",
+  "browser": "21.1.1",
   "documented": [
+    "21.1.1",
     "21.1.0",
     "21.0.0",
     "20.6.0",
@@ -20,9 +21,9 @@
   ],
   "browserMinor": "21.1",
   "browserMajor": "21",
-  "playwright": "1.65.1",
-  "node": "26.13.1",
-  "playwrightBundled": "1.65.1",
-  "playwrightDockerImage": "mcr.microsoft.com/playwright:v1.65.1-noble",
-  "playwrightDocker": "1.65.1"
+  "playwright": "1.66.1",
+  "node": "26.15.1",
+  "playwrightBundled": "1.66.1",
+  "playwrightDockerImage": "mcr.microsoft.com/playwright:v1.66.1-noble",
+  "playwrightDocker": "1.66.1"
 }

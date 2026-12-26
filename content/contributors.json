@@ -1,7 +1,7 @@
 {
   "source": ".all-contributorsrc, maintained by the all-contributors bot",
-  "generated": "2026-11-24",
-  "total": 211,
+  "generated": "2026-12-26",
+  "total": 219,
   "core": [
     {
       "login": "aaltat",
@@ -2624,10 +2624,12 @@
       "avatar": "/avatars/mvanhorn.jpg",
       "profile": "https://github.com/mvanhorn",
       "ways": [
-        "code"
+        "code",
+        "testing"
       ],
       "contributions": [
-        "code"
+        "code",
+        "test"
       ]
     },
     {
@@ -2690,6 +2692,104 @@
       ],
       "contributions": [
         "financial"
+      ]
+    },
+    {
+      "login": "Sven051968",
+      "name": "Sven051968",
+      "avatar": "/avatars/Sven051968.png",
+      "profile": "https://github.com/Sven051968",
+      "ways": [
+        "report"
+      ],
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "AtirCoder",
+      "name": "AtirCoder",
+      "avatar": "/avatars/AtirCoder.png",
+      "profile": "https://github.com/AtirCoder",
+      "ways": [
+        "code"
+      ],
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "kayaal34",
+      "name": "Yahya Kayaal",
+      "avatar": "/avatars/kayaal34.png",
+      "profile": "https://kayaal.is-a.dev",
+      "ways": [
+        "docs"
+      ],
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
+      "login": "langyi-ship-it",
+      "name": "langyi-ship-it",
+      "avatar": "/avatars/langyi-ship-it.png",
+      "profile": "https://github.com/langyi-ship-it",
+      "ways": [
+        "docs",
+        "report"
+      ],
+      "contributions": [
+        "bug",
+        "doc"
+      ]
+    },
+    {
+      "login": "JordivLaarhoven",
+      "name": "JordivLaarhoven",
+      "avatar": "/avatars/JordivLaarhoven.png",
+      "profile": "https://github.com/JordivLaarhoven",
+      "ways": [
+        "report"
+      ],
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "bimboooo55",
+      "name": "bimbooo",
+      "avatar": "/avatars/bimboooo55.jpg",
+      "profile": "https://github.com/bimboooo55",
+      "ways": [
+        "code"
+      ],
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "bunnyloop7",
+      "name": "bunny seo",
+      "avatar": "/avatars/bunnyloop7.jpg",
+      "profile": "https://github.com/bunnyloop7",
+      "ways": [
+        "code"
+      ],
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Mohanad49",
+      "name": "Mohanad Yehia",
+      "avatar": "/avatars/Mohanad49.png",
+      "profile": "https://myehia.vercel.app",
+      "ways": [
+        "code"
+      ],
+      "contributions": [
+        "code"
       ]
     }
   ]

@@ -1,8 +1,8 @@
 {
-  "stars": 665,
-  "releases": 193,
-  "contributors": 211,
-  "fetched": "2026-11-24",
+  "stars": 675,
+  "releases": 194,
+  "contributors": 219,
+  "fetched": "2026-12-26",
   "sources": {
     "stars": "https://github.com/MarketSquare/robotframework-browser",
     "releases": "https://pypi.org/project/robotframework-browser/"
