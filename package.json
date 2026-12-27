@@ -25,24 +25,24 @@
     "devices": "node scripts/build-devices.ts"
   },
   "dependencies": {
-    "@nuxt/content": "^3.17.0",
+    "@nuxt/content": "^3.17.1",
     "minimark": "^1.0.0",
     "nuxt": "^4.7.1",
     "nuxt-llms": "^0.3.3",
-    "shiki": "^4.6.1",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.2"
+    "shiki": "^4.8.2",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@nuxt/test-utils": "^4.5.0",
     "@types/sanitize-html": "^2.16.2",
     "@types/turndown": "^5.0.6",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/test-utils": "^2.6.0",
     "better-sqlite3": "^13.2.0",
     "happy-dom": "^21.0.4",
     "nuxt-studio": "^1.8.2",
-    "playwright-core": "^1.66.0",
+    "playwright-core": "^1.66.1",
     "sanitize-html": "^2.19.0",
     "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2",
